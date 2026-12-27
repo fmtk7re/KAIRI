@@ -1,3 +1,5 @@
 timestamp,exchange,symbol,last_price,mark_price,index_price,funding_rate,funding_interval_h,funding_rate_8h
 2026-12-27T00:00:48+0000,gate,HOOD_USDT,76.57,76.58,76.581,0,8.0,0.00000000
 2026-12-27T00:00:51+0000,phemex,HOODUSDT,76.62,76.61,76.61,0,8.0,0.00000000
+2026-12-27T00:11:03+0000,gate,HOOD_USDT,76.64,76.63,76.622,0,8.0,0.00000000
+2026-12-27T00:11:06+0000,phemex,HOODUSDT,76.66,76.67,76.67875,0,8.0,0.00000000
